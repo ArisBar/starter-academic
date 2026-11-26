@@ -78,7 +78,7 @@ email: "aristidebaratin@hotmail.com"
 highlight_name: false
 ---
 
- I'm a Senior Research Scientist at Samsung AI Lab (SAIL) Montreal, located at Mila - Quebec AI Institute, and an Adjunct Professor at Université de Montréal. I also hold an NSERC Discovery Grant (2026–2031).
+ I'm a Senior Research Scientist at Samsung AI Lab (SAIL) Montreal, based at Mila - Quebec AI Institute, and an Adjunct Professor at Université de Montréal. I also hold an NSERC Discovery Grant (2026–2031).
 
 My research focuses on the mathematical foundations of machine learning, particularly the geometry and stochastic dynamics of neural network training, implicit regularization, generalization, and optimization. I am interested in understanding how learning algorithms shape representations and select solutions, and how these insights can lead to more effective algorithms.
 
