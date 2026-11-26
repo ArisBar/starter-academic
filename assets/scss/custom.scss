@@ -1,0 +1,37 @@
+// Site-specific style overrides, loaded after the theme's styles.
+
+// About section: give Research Interests more room than Education
+// (the theme uses 5/12 and 7/12 columns).
+@media (min-width: 768px) {
+  #about .col-lg-8 > .row > .col-md-5 {
+    flex: 0 0 58.333%;
+    max-width: 58.333%;
+  }
+  #about .col-lg-8 > .row > .col-md-7 {
+    flex: 0 0 41.667%;
+    max-width: 41.667%;
+  }
+}
+
+// Research Interests: bold label on its own line, subtopics below in
+// smaller gray text.
+.ul-interests li {
+  font-size: 0.85rem;
+  line-height: 1.4;
+  color: #6c757d;
+  margin-bottom: 0.6rem;
+
+  strong {
+    display: block;
+    font-size: 1rem;
+    color: #212529;
+  }
+}
+
+.dark .ul-interests li {
+  color: #a0a7ae;
+
+  strong {
+    color: #e9ecef;
+  }
+}

@@ -19,10 +19,10 @@ organizations:
 
 # Interests to show in About widget
 interests:
-  - "**Mathematics of machine learning:** learning dynamics, implicit bias, generalization, representation learning"
-  - "**Optimization:** stochastic optimization, optimization geometry, efficient deep learning algorithms"
-  - "**Scientific machine learning:** foundation models, transfer and adaptation, uncertainty, molecular design, semiconductor manufacturing"
-  - "**Mathematical physics:** quantum gravity, state sums, representation theory, higher algebra"
+  - "**Mathematics of machine learning** learning dynamics, implicit bias, generalization, representation learning"
+  - "**Optimization** stochastic optimization, optimization geometry, efficient deep learning algorithms"
+  - "**Scientific machine learning** foundation models, transfer and adaptation, uncertainty, molecular design, semiconductor manufacturing"
+  - "**Mathematical physics** quantum gravity, state sums, representation theory, higher algebra"
 
 # Education to show in About widget
 education:
