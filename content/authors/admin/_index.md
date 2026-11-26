@@ -6,28 +6,25 @@ title: Aristide Baratin
 superuser: true
 
 # Role/position/tagline
-role: AI Research Scientist
+role: Senior Research Scientist<br>Adjunct Professor
 
 # Organizations/Affiliations to show in About widget
 organizations:
-- name: Samsung - SAIT AI Lab Montreal 
+- name: Samsung AI Lab (SAIL) Montreal 
 #Mila, Université de Montréal
   url: https://www.sait.samsung.co.kr/saithome/about/labs.do
+- name: Université de Montréal
+  url: https://www.umontreal.ca/
 
 # Short bio (displayed in user profile at end of posts)
 # bio: My research interests include distributed robotics, mobile computing and programmable matter.
 
 # Interests to show in About widget
 interests:
-  #- Machine learning 
-  - Machine learning
-  - Deep learning theory
- # - Statistical learning theory
-  - Representation learning 
-  - Optimization
-  - Generalization, robustness
-  #- Out of distribution generalization
-  #- Applications in computer vision, NLP
+  - "**Mathematics of machine learning:** learning dynamics, implicit bias, generalization, representation learning"
+  - "**Optimization:** stochastic optimization, optimization geometry, efficient deep learning algorithms"
+  - "**Scientific machine learning:** foundation models, transfer and adaptation, uncertainty, molecular design, semiconductor manufacturing"
+  - "**Mathematical physics:** quantum gravity, state sums, representation theory, higher algebra"
 
 # Education to show in About widget
 education:
@@ -83,11 +80,17 @@ email: "aristidebaratin@hotmail.com"
 highlight_name: false
 ---
 
- I'm  a research scientist at Samsung SAIT AI Lab Montreal, an academic-style research lab situated within Mila - Quebec AI Institute. My research revolves around foundational aspects of deep learning algorithms, with a focus on understanding and improving their robustness and generalization performance. I recently earned a PhD in machine learning at Mila, University of Montreal, advised by Simon Lacoste-Julien. 
+ I'm a Senior Research Scientist at Samsung AI Lab (SAIL) Montreal, an academic-style research lab situated within Mila - Quebec AI Institute,  and an Adjunct Professor at Université de Montréal. I also hold an NSERC Discovery Grant (2026–2031).
 
-Prior to my time at Mila,  I've worked as a theorerical physicist, first as a junior scientist at the Max Planck Institute for Gravitational Physics in Potsdam, then as a Humboldt Fellow hosted by the University of Waterloo and McGill. My work was mainly about quantum gravity and associated mathematical structures from higher dimensional algebra and matrix models.  I received a PhD in physics from Perimeter Institute in Waterloo and Ecole Normale Supérieure de Lyon, under the supervision of  Laurent Freidel. 
+My research focuses on the mathematical foundations of machine learning, particularly the geometry and stochastic dynamics of neural network training, implicit regularization, generalization, and optimization. I am interested in understanding how learning algorithms shape representations and select solutions, and how these insights can lead to more effective algorithms.
 
-I also love teaching. I've taught numerous classes in mathematics, physics and computer science as a teacher’s assistant at ENS  Lyon and UdeM and as a course lecturer at UW and McGill.
+I also work on AI for science, with research spanning molecular design and foundation models for scientific inference. At Samsung, my current interests include developing transferable models for semiconductor manufacturing processes, with an emphasis on learning across related systems, adapting to changing conditions, and making predictions from limited data.
+
+Before moving into machine learning, I worked as a mathematical physicist, first at the Max Planck Institute for Gravitational Physics in Potsdam, and later as a Humboldt Fellow at the University of Waterloo and McGill University. My research concerned quantum gravity and its mathematical foundations, particularly geometric state sums, higher representation theory, and group field theories. I continue to work on mathematical physics, with current interests in geometric deformations and dualities of state-sum observables. 
+
+I hold a PhD in machine learning from Université de Montréal/Mila, supervised by Simon Lacoste-Julien, and a PhD in theoretical physics from Ecole Normale Supérieure de Lyon and Perimeter Institute in Waterloo, supervised by Laurent Freidel.
+
+I also enjoy teaching and mentoring students. I have taught mathematics at the University of Waterloo and McGill University, and currently supervise graduate research in machine learning through my adjunct appointment at Université de Montréal.
 
 {{< icon name="download" pack="fas" >}} See my {{< staticref "uploads/resume.pdf" "newtab" >}} curriculum vitae {{< /staticref >}} for more details. 
 
