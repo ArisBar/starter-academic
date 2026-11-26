@@ -24,8 +24,11 @@ abstract: "Group field theories (GFT) are higher dimensional generalizations of 
 # Summary. An optional shortened abstract.
 summary: "Physical Review D, 2014"
 
+categories:
+- Mathematical Physics
+
 tags:
-- Source Themes
+- Peer-reviewed
 featured: false
 
 links:

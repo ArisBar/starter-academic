@@ -31,8 +31,11 @@ abstract: Neural networks are known to be a class of highly expressive functions
 # Summary. An optional shortened abstract.
 summary: "ICML 2019"
 
+categories:
+- Machine Learning
+
 tags:
-- Source Themes
+- Peer-reviewed
 featured: false
 
 links:

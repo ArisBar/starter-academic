@@ -24,8 +24,11 @@ abstract: "Group field theories have recently been shown to admit a 1/N expansio
 # Summary. An optional shortened abstract.
 summary: "Letters in Mathematical Physics, 2014"
 
+categories:
+- Mathematical Physics
+
 tags:
-- Source Themes
+- Peer-reviewed
 featured: false
 
 links:

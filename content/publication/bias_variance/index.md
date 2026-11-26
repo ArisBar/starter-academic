@@ -30,8 +30,11 @@ abstract: "The bias-variance tradeoff tells us that as model complexity increase
 # Summary. An optional shortened abstract.
 summary: "ICML 2019, Workshop on Identifying and Understanding Deep Learning Phenomena"
 
+categories:
+- Machine Learning
+
 tags:
-- Source Themes
+- Preprint
 featured: false
 
 links:

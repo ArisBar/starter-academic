@@ -22,8 +22,11 @@ abstract: "Efficiently exploring complex loss landscapes is key to the performan
 # Summary. An optional shortened abstract.
 summary: "arXiv, 2024"
 
+categories:
+- Machine Learning
+
 tags:
-- Source Themes
+- Preprint
 featured: false
 
 links:

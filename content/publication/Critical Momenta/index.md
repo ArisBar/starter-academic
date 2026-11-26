@@ -24,8 +24,11 @@ abstract: "Adaptive gradient-based optimizers, particularly Adam, have left thei
 # Summary. An optional shortened abstract.
 summary: "TMLR, 2024"
 
+categories:
+- Machine Learning
+
 tags:
-- Source Themes
+- Peer-reviewed
 featured: false
 
 links:

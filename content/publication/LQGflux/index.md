@@ -24,8 +24,11 @@ abstract: The Hilbert space of loop quantum gravity is usually described in term
 # Summary. An optional shortened abstract.
 summary: "Classical Quantum Gravity, 2011"
 
+categories:
+- Mathematical Physics
+
 tags:
-- Source Themes
+- Peer-reviewed
 featured: false
 
 links:

@@ -24,8 +24,11 @@ abstract: We provide a short and non-technical summary of our current knowledge 
 # Summary. An optional shortened abstract.
 summary: "Loops '11 Conference"
 
+categories:
+- Mathematical Physics
+
 tags:
-- Source Themes
+- Peer-reviewed
 featured: false
 
 links:

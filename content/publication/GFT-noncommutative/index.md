@@ -24,8 +24,11 @@ abstract: We introduce a dual formulation of group field theories, making them a
 # Summary. An optional shortened abstract.
 summary: "PRL, 2010"
 
+categories:
+- Mathematical Physics
+
 tags:
-- Source Themes
+- Peer-reviewed
 featured: false
 
 links:

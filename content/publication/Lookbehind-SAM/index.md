@@ -22,8 +22,11 @@ abstract: "Sharpness-aware minimization (SAM) methods have gained increasing pop
 # Summary. An optional shortened abstract.
 summary: "ICML, 2024"
 
+categories:
+- Machine Learning
+
 tags:
-- Source Themes
+- Peer-reviewed
 featured: false
 
 links:

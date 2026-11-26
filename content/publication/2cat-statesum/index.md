@@ -24,8 +24,11 @@ abstract: It has long been argued that higher categories provide the proper alge
 # Summary. An optional shortened abstract.
 summary: "Journal of Mathematical Physics,  2015"
 
+categories:
+- Mathematical Physics
+
 tags:
-- Source Themes
+- Peer-reviewed
 featured: false
 
 links:

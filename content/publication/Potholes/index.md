@@ -22,8 +22,11 @@ abstract: "Sharpness-aware minimization (SAM) encourages flat minima by perturbi
 # Summary. An optional shortened abstract.
 summary: "arXiv, 2026"
 
+categories:
+- Machine Learning
+
 tags:
-- Source Themes
+- Preprint
 featured: false
 
 links:

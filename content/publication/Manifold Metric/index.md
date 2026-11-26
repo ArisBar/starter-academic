@@ -22,8 +22,11 @@ abstract: "Determining the optimal model for a given task often requires trainin
 # Summary. An optional shortened abstract.
 summary: "CoLLAs, 2025"
 
+categories:
+- Machine Learning
+
 tags:
-- Source Themes
+- Peer-reviewed
 featured: false
 
 links:

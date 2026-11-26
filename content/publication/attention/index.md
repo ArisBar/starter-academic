@@ -26,8 +26,11 @@ abstract: Attention is a powerful component of modern neural networks across a w
 # Summary. An optional shortened abstract.
 summary: "Note: This is a conference version of \"A Mathematical Theory of Attention\" arXiv:2007.02876."
 
+categories:
+- Machine Learning
+
 tags:
-- Source Themes
+- Preprint
 featured: false
 
 links:

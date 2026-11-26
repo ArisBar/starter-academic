@@ -22,8 +22,11 @@ abstract: "Machine learning systems often acquire biases by leveraging undesired
 # Summary. An optional shortened abstract.
 summary: "NeurIPS, 2024"
 
+categories:
+- Machine Learning
+
 tags:
-- Source Themes
+- Peer-reviewed
 featured: false
 
 links:

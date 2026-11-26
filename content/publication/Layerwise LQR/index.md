@@ -22,8 +22,11 @@ abstract: "Geometry-aware optimizers such as Newton and natural gradient can imp
 # Summary. An optional shortened abstract.
 summary: "NeurIPS, 2026"
 
+categories:
+- Machine Learning
+
 tags:
-- Source Themes
+- Peer-reviewed
 featured: false
 
 links:

@@ -24,8 +24,11 @@ abstract: We show how Feynman amplitudes of standard QFT on flat and homogeneous
 # Summary. An optional shortened abstract.
 summary: "Classical and Quantum Gravity, 2007"
 
+categories:
+- Mathematical Physics
+
 tags:
-- Source Themes
+- Peer-reviewed
 featured: false
 
 links:

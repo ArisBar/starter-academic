@@ -31,8 +31,11 @@ abstract: We approach the problem of implicit regularization in deep learning fr
 # Summary. An optional shortened abstract.
 summary: "AISTATS 2021"
 
+categories:
+- Machine Learning
+
 tags:
-- Source Themes
+- Peer-reviewed
 featured: false
 
 links:

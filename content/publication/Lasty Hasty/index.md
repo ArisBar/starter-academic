@@ -24,8 +24,11 @@ abstract: Among attempts at giving a theoretical account of the success of deep 
 # Summary. An optional shortened abstract.
 summary: "TMLR, 2022"
 
+categories:
+- Machine Learning
+
 tags:
-- Source Themes
+- Peer-reviewed
 featured: false
 
 links:

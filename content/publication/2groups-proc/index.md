@@ -25,8 +25,11 @@ abstract: "Just as 3d state sum models, including 3d quantum gravity, can be bui
 # Summary. An optional shortened abstract.
 summary: "XXV Max Born Symposium, Wroclaw, Poland"
 
+categories:
+- Mathematical Physics
+
 tags:
-- Source Themes
+- Peer-reviewed
 featured: false
 
 links:

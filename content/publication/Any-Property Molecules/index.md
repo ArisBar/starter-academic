@@ -22,8 +22,11 @@ abstract: "Generating novel molecules is challenging, with most representations 
 # Summary. An optional shortened abstract.
 summary: "TMLR, 2025"
 
+categories:
+- Machine Learning
+
 tags:
-- Source Themes
+- Peer-reviewed
 featured: false
 
 links:

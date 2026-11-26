@@ -30,8 +30,11 @@ abstract: "We argue that the estimation of mutual information between high dimen
 # Summary. An optional shortened abstract.
 summary: "ICML 2018"
 
+categories:
+- Machine Learning
+
 tags:
-- Source Themes
+- Peer-reviewed
 featured: false
 
 links:

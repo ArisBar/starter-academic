@@ -24,8 +24,11 @@ abstract: We study the issue of diffeomorphism symmetry in group field theories 
 # Summary. An optional shortened abstract.
 summary: "Physical Review D, 2011."
 
+categories:
+- Mathematical Physics
+
 tags:
-- Source Themes
+- Peer-reviewed
 featured: false
 
 links:

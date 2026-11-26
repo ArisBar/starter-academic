@@ -22,8 +22,11 @@ abstract: "Generating novel molecules with out-of-distribution properties is a m
 # Summary. An optional shortened abstract.
 summary: "arXiv, 2025"
 
+categories:
+- Machine Learning
+
 tags:
-- Source Themes
+- Preprint
 featured: false
 
 links:

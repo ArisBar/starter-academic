@@ -27,8 +27,11 @@ abstract: "In this article, we report our work on the Kaggle Challenge: Flavours
 # Summary. An optional shortened abstract.
 summary: "Technical report, 2017"
 
+categories:
+- Machine Learning
+
 tags:
-- Source Themes
+- Preprint
 featured: false
 
 links:

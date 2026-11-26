@@ -24,8 +24,11 @@ abstract: A dual formulation of group field theories, obtained by a Fourier tran
 # Summary. An optional shortened abstract.
 summary: "New Journal of Physics, 2011"
 
+categories:
+- Mathematical Physics
+
 tags:
-- Source Themes
+- Peer-reviewed
 featured: false
 
 links:

@@ -22,8 +22,11 @@ abstract: "Models prone to spurious correlations in training data often produce 
 # Summary. An optional shortened abstract.
 summary: "ICML, 2024"
 
+categories:
+- Machine Learning
+
 tags:
-- Source Themes
+- Peer-reviewed
 featured: false
 
 links:

@@ -24,8 +24,11 @@ abstract: "Spin foam models are an attempt for a covariant, or path integral for
 # Summary. An optional shortened abstract.
 summary: "New Journal of Physics, 2012"
 
+categories:
+- Mathematical Physics
+
 tags:
-- Source Themes
+- Peer-reviewed
 featured: false
 
 links:

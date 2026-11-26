@@ -24,8 +24,11 @@ abstract: In a recent work, a dual formulation of group field theories as non-co
 # Summary. An optional shortened abstract.
 summary: "PRD, 2012"
 
+categories:
+- Mathematical Physics
+
 tags:
-- Source Themes
+- Peer-reviewed
 featured: false
 
 links:

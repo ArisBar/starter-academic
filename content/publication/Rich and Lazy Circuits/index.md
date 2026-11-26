@@ -22,8 +22,11 @@ abstract: "In theoretical neuroscience, recent work leverages deep learning tool
 # Summary. An optional shortened abstract.
 summary: "ICLR, 2024"
 
+categories:
+- Machine Learning
+
 tags:
-- Source Themes
+- Peer-reviewed
 featured: false
 
 links:

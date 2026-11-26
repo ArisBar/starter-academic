@@ -24,8 +24,11 @@ abstract: "A \"2-group\" is a category equipped with a multiplication satisfying
 # Summary. An optional shortened abstract.
 summary: "Memoirs of the AMS, 2012"
 
+categories:
+- Mathematical Physics
+
 tags:
-- Source Themes
+- Peer-reviewed
 featured: false
 
 links:

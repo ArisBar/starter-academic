@@ -24,8 +24,11 @@ abstract: We propose a unifying view to analyze the representation quality of se
 # Summary. An optional shortened abstract.
 summary: "arxiv, 2022"
 
+categories:
+- Machine Learning
+
 tags:
-- Source Themes
+- Preprint
 featured: false
 
 links:

@@ -31,8 +31,11 @@ abstract: Recent research showed that deep neural networks are highly sensitive 
 # Summary. An optional shortened abstract.
 summary: 'NIPS 2017, Machine Deception Workshop'
 
+categories:
+- Machine Learning
+
 tags:
-- Source Themes
+- Preprint
 featured: false
 
 links:

@@ -24,8 +24,11 @@ abstract: "In this work we show that 3d Feynman amplitudes of standard QFT in fl
 # Summary. An optional shortened abstract.
 summary: "Classical and Quantum Gravity, 2007"
 
+categories:
+- Mathematical Physics
+
 tags:
-- Source Themes
+- Peer-reviewed
 featured: false
 
 links:
